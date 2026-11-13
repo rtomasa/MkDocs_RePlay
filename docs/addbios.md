@@ -46,6 +46,7 @@ The following table is a reference about the minimum required BIOS files used by
 | `microsoft_msx` | `Machines/Shared Roms/MSX2PEXT.ROM` |
 | `microsoft_msx` | `Machines/Shared Roms/FMPAC.ROM` |
 | `microsoft_msx` | `Machines/Shared Roms/KANJI.ROM` |
+| `native_games` | `AnyGM.ini` |
 | `nec_pcecd` | `gexpress.pce` |
 | `nec_pcecd` | `syscard1.pce` |
 | `nec_pcecd` | `syscard2.pce` |
@@ -131,6 +132,7 @@ Here you can see a the full BIOS folder structure:
 ```sh
 ├── 5200.rom
 ├── 7800 BIOS (U).rom
+├── AnyGM.ini
 ├── bios_CD_E.bin
 ├── bios_CD_J.bin
 ├── bios_CD_U.bin

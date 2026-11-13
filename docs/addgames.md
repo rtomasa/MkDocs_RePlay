@@ -63,4 +63,10 @@ Please check the supported file formats for ROMs and CD images from the [Compati
 
 Note that to save RAM and improve boot times, RePlayOS only supports compressed `zip` files for a limited number of systems.
 
+## Native Games and ScummVM
+
+[RePlay Native Games](native_games.md) uses `roms/native_games` on Raspberry Pi 4/5. GameMaker ZIP archives use `.zgm` and require `bios/AnyGM.ini` from `replay_bios_v13.zip`.
+
+[ScummVM](scummvm.md) uses `roms/native_games` or `roms/scummvm` on all supported Pi models. Launch `.scummvm`, `.svm`, or `.zsvm` files directly. Rename ZIP game archives to `.zsvm`.
+
 For information about M3U multi-disc support please check [M3U Multi-Disc Management](m3u.md) from the advanced Wiki section.

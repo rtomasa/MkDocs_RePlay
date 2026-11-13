@@ -1,5 +1,18 @@
 # Changelog
 
+# v2.2.5
+- [X] Created new replay_bios_v13.zip pack:
+    - Added the required GameMaker `AnyGM.ini` file
+- [X] Updated Credits (special thanks to Antonio Abad and Chris Skitch)
+- [X] Added Insider-only `RePlay Native Games` using `roms/native_games` for Raspberry Pi 4/5, supporting:
+    - GameMaker games (`.zgm` ZIP archives, with 4:3 CRT and 16:9 LCD defaults)
+    - ScummVM games (`.scummvm`, `.svm`, and `.zsvm` files)
+- [X] Added `.zsvm` support in `roms/scummvm` and removed ScummVM M3U shortcuts; launch `.scummvm`, `.svm`, or `.zsvm` files directly
+- [X] Added an internal ScummVM naming database with 12,640 `engine_gameid` mappings, displaying full game names for matching ScummVM filenames in `roms/scummvm` and `roms/native_games`, including Favorites and Recents; engine prefixes resolve ambiguous game IDs, and 12,412 unambiguous bare IDs remain supported. See the [full filename ID mappings](scummvm_db.md)
+- [X] Added a Ports category for ScummVM and Native Games in `Visibility > Show ports`
+- [X] Added support for libretro asynchronous audio required by some port game engines
+- [X] Fixed empty setting value menus in System settings for external and other cores that provide v2 options without categories
+
 # v2.1.0
 - [X] Removed the Insider requirement for the experimental Vulkan renderer and Nintendo GameCube, Nintendo Wii, and Arcade Triforce (Dolphin) cores on Raspberry Pi 5; these cores still require Vulkan, and Sony PlayStation 2 remains Insider-only
 - [X] Added `ANALOG FILTER` with RGB, S-Video and Composite modes, and dynamic Dither Blending for pixel-pattern transparencies; supports NTSC/PAL content across systems, consistent colour levels, non-integer scaling and independent display effects without changing core options

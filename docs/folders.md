@@ -40,6 +40,7 @@ storage
 │   ├── _favorites
 │   ├── ibm_pc
 │   ├── microsoft_msx
+│   ├── native_games
 │   ├── nec_pce
 │   ├── nec_pcecd
 │   ├── nintendo_ds
@@ -118,6 +119,7 @@ storage
 │   ├── _favorites
 │   ├── ibm_pc
 │   ├── microsoft_msx
+│   ├── native_games
 │   ├── nec_pce
 │   ├── nec_pcecd
 │   ├── nintendo_ds
@@ -174,6 +176,7 @@ storage
     ├── _favorites
     ├── ibm_pc
     ├── microsoft_msx
+    ├── native_games
     ├── nec_pce
     ├── nec_pcecd
     ├── nintendo_ds
@@ -219,6 +222,8 @@ This is where input and core configurations are saved. Input profiles can apply 
 
 ## roms folder
 This is where you can copy your game files. The system folders are prefixed by the company name for better categorization. Additionally, there are special system folders prefixed with an underscore, such as [`_autostart`](autostart.md), `_extra`, `_favorites`, and `_recent`.
+
+`roms/scummvm` holds ScummVM launcher files (`.svm`, `.scummvm`) and `.zsvm` game archives. [RePlay Native Games](native_games.md) uses `roms/native_games` for GameMaker and ScummVM games on Raspberry Pi 4/5 with a valid Insider token. Both systems appear under `Visibility > Show ports`.
 
 ## replays folder
 

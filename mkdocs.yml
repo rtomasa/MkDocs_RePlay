@@ -95,7 +95,10 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Replay Control: replaycontrol.md
+  - RePlayOS Friends:
+    - Overview: friends.md
+    - Replay Control: replaycontrol.md
+    - RetroTV: retrotv.md
   - Wiki (basic):
     - Requirements: sysreq.md
     - Supported Systems: systems.md
@@ -130,6 +133,8 @@ nav:
     - M3U Multi-Disc Management: m3u.md
     - Pi3/4 Audio Jack: pi3jack.md
     - ScummVM: scummvm.md
+    - ScummVM Game IDs: scummvm_db.md
+    - Native Games: native_games.md
     - DOSBox: dosbox.md
     - N64 C-Buttons: n64cbtns.md
     - Emulation Know-How: insights.md

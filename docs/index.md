@@ -100,6 +100,7 @@ Replay Control was created by [Antonio Abad (lapastillaroja)](https://github.com
 - Support for audio normalization.
 - Support for external USB/GPIO audio DACs.
 - Support for [RetroAchievements](rcheevos.md) in compatible libretro cores and games.
+- [RePlay Native Games](native_games.md) on Raspberry Pi 4/5 for GameMaker and ScummVM games, with `.zgm` and `.zsvm` archive support.
 - Experimental [Insider Replays](replays.md) input recording and playback for compatible cores.
 - Experimental Vulkan renderer on Raspberry Pi 5; OpenGL ES remains the default.
 - Experimental GameCube, Wii, and Triforce cores on Raspberry Pi 5 using Vulkan; PlayStation 2 additionally requires a valid Insider token. Virtual Boy is available on all supported Pi models.

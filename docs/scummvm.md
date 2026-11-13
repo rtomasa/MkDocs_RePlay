@@ -1,52 +1,47 @@
 # ScummVM
 
+Place games in `roms/scummvm`. ScummVM is available on all supported Pi models. Enable `REPLAY OPTIONS > VISIBILITY > SHOW PORTS` to show it in the main menu; this option is On by default.
+
+On Raspberry Pi 4/5, you can also keep ScummVM games in `roms/native_games`. See [RePlay Native Games](native_games.md).
+
 ## Game launcher files
 
-ScummVM supports `.svm` and `.scummvm` launcher files. You can create an empty file with either of these extensions and place it inside the game folder. The file name can be anything, as ScummVM detects the game based on the contents of the folder.
+ScummVM supports `.svm` and `.scummvm` launcher files. Create an empty file with either extension inside the folder containing the game's data. ScummVM detects the game from that folder's contents.
 
-For example, you can create an empty file named `Day of the Tentacle.svm`, place it in the game folder, and that is all that is required.
+For example:
 
-## M3U playlists (single‑entry and folders)
-
-You can also use `.m3u` playlists to launch ScummVM games. Single‑entry m3u files are resolved to the referenced content (relative paths are supported), and the referenced files/folders are hidden from the UI to keep the list clean.
-
-Example `Day of the Tentacle.m3u` content (relative path):
-
-`./tentacle/tentacle.svm`
-
-**Notes**:
-
-* Single‑entry m3u playlists launch the referenced file directly.
-* Multi‑entry m3u playlists are kept intact for multi‑disc systems.
-
-## Recommended `scummvm.ini` configuration file
-
-```ini
-[scummvm]
-autosave_period=300
-mute=false
-native_mt32=false
-gui_use_game_language=false
-confirm_exit=false
-mt32_device=mt32
-gui_scale=200
-gui_return_to_launcher_at_exit=false
-gui_disable_fixed_font_scaling=false
-subtitles=true
-multi_midi=true
-fullscreen=true
-gui_renderer=normal
-gm_device=auto
-sfx_volume=192
-;soundfont=/media/<unit>/bios/scummvm/soundfonts/Roland_SC-55.sf2
-music_volume=256
-speech_mute=false
-music_driver=auto
-opl_driver=auto
-speech_volume=192
-gui_language=en
-enable_gs=true
+```text
+roms/scummvm/
+└── tentacle/
+    ├── scumm_tentacle.svm
+    └── ...game data files...
 ```
+
+The launcher filename can be anything. Using a recognized filename ID in `engine_gameid` format, such as `scumm_tentacle.svm`, also lets RePlay display the full game title.
+
+## Compressed games (.zsvm)
+
+You can launch a game directly from a ZIP archive by renaming its extension from `.zip` to `.zsvm`. For example, `scumm_monkey.zip` becomes `scumm_monkey.zsvm`. RePlay's file browser accepts `.zsvm` for ScummVM archives.
+
+Keep one game's data at the archive root or inside a single containing folder, preserving its subdirectories. Archives containing several separate game folders are not searched recursively. ScummVM detects the game from the archive contents, so an empty launcher file is not required inside the archive.
+
+The core reads the archive without extracting it to disk. Large archived data files can require substantial RAM. If a game needs writable data or does not work from an archive, use an unpacked game folder with a `.svm` or `.scummvm` launcher instead. Saves use the configured save directory.
+
+## Game names in the browser
+
+RePlay's internal naming database contains 12,640 ScummVM mappings using `engine_gameid` filename IDs. It matches the filename without its extension, ignoring case: `scumm_monkey.zsvm` displays as **The Secret of Monkey Island**.
+
+See the [full ScummVM Game ID and name mappings](scummvm_db.md) to find the name to use for your game. Search by game title or ID, then use the **Filename ID** before `.scummvm`, `.svm`, or `.zsvm`.
+
+The engine prefix is required when a bare Game ID is shared by several engines. For example, `ags_abduction.svm` displays as **Abduction**, while `glk_abduction.svm` displays as **Of Masters and Mistresses - Ep. 1: Abduction**. Use an underscore between the engine and game ID.
+
+The 12,412 unambiguous bare Game IDs remain supported for compatibility, so `monkey.zsvm` also displays as **The Secret of Monkey Island**.
+
+This applies to `.scummvm`, `.svm`, and `.zsvm` files in both ScummVM and Native Games, including their entries in Favorites and Recents. Unknown IDs and ambiguous bare IDs keep their filename-based names. RePlay does not inspect launcher or archive contents to choose the displayed title, and it does not rename files or change launch paths.
+
+## Interface defaults
+
+RePlay defaults ScummVM's interface to **16:9** and **HD / 720** on LCD, and **4:3** and **SD / 480** on CRT in both ScummVM and Native Games. These settings control ScummVM dialogs and its launcher, independently of the game's own display.
 
 ## About General MIDI music
 

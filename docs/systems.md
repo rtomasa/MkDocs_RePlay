@@ -2,9 +2,6 @@
 
 ## Compatibility Matrix
 
-The GameCube, Wii, Triforce, and PlayStation 2 rows are experimental and require Raspberry Pi 5 with Vulkan selected as the preferred renderer. Only PlayStation 2 additionally requires a valid Insider token. Virtual Boy is a standard system on all supported Pi models. Format lists match the current frontend file browser.
-
-
 | System                                | RPi 3                     | RPi 4            | RPi 5                      | Supported Format   |
 | ------------------------------------- | :--------------:          | :--------------: | :------------:             | ------------------ |
 | Arcade (FBNeo)                        | :yellow_circle:           | :green_circle:   | :green_circle:             | zip |
@@ -55,7 +52,8 @@ The GameCube, Wii, Triforce, and PlayStation 2 rows are experimental and require
 | Microsoft MSX                         | :green_circle:            | :green_circle:   | :green_circle:             | rom, ri, mx1, mx2, dsk, col, sg, sc, sf, cas, m3u |
 | Sinclair ZX Spectrum                  | :green_circle:            | :green_circle:   | :green_circle:             | tzx, tap, z80, rzx, scl, trd, dsk, dck, sna, szx|
 | IBM PC (MS-DOS)                       | :yellow_circle:           | :yellow_circle:  | :green_circle:             | zip, dosz, exe, com, bat, iso, cue, img, m3u, m3u8 |
-| ScummVM                               | :green_circle:            | :green_circle:   | :green_circle:             | scummvm, svm |
+| [ScummVM](scummvm.md)                 | :green_circle:            | :green_circle:   | :green_circle:             | scummvm, svm, zsvm |
+| [RePlay Native Games](native_games.md) | :red_circle: | :yellow_circle: | :green_circle: | win, droid, unx, ios, port, apk, yyp, yyz, gmd, gmk, gm6, gm81, exe, anygm, zgm, scummvm, svm, zsvm |
 | [Alpha Player](alphaplayer.md)        | :red_circle:              | :yellow_circle:  | :green_circle:             | mkv, avi, f4v, f4f, 3gp, ogm, flv, mp4, mp3, flac, ogg, m4a, webm, 3g2, mov, wmv, mpg, mpeg, vob, asf, divx, m2p, m2ts, ps, ts, mxf, wma, wav, s3m, it, xm, mod, ay, gbs, gym, hes, kss, nsf, nsfe, sap, spc, vgm, vgz |
 
 ## Icon Description

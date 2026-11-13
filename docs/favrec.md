@@ -37,6 +37,10 @@ The RePLay frontend provides a powerful and intuitive system to manage your favo
 * **Update Timestamp**: Automatically updates timestamps when revisiting games, ensuring the most recent plays appear first.
 * **Pruning and Organization**: Users can manually remove entries from their Recent Games list to keep it relevant and concise.
 
+## ScummVM game names
+
+ScummVM entries from `roms/scummvm` and `roms/native_games` use the same naming database in Favorites and Recents as in the game browser. Use `engine_gameid` filenames: for example, `scumm_monkey.zsvm` displays as **The Secret of Monkey Island**. Unambiguous bare Game IDs remain supported. Unknown IDs and ambiguous bare IDs retain their filename-based names; use the engine prefix to resolve ambiguous IDs, such as `ags_abduction.svm` or `glk_abduction.svm`. See [ScummVM game names](scummvm.md#game-names-in-the-browser) and the [full filename ID mappings](scummvm_db.md).
+
 ## Folder Structure Overview
 
 The RePLay frontend uses two special folders:

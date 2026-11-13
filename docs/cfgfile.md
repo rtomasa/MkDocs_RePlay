@@ -280,6 +280,10 @@ view_arcade = "true"
 view_console = "true"
 view_computer = "true"
 view_handheld = "true"
+# view_ports
+## Show ScummVM and RePlay Native Games in the main menu
+## Native Games also requires Pi 4/5
+view_ports = "true"
 # view_players
 ## 0 = show all
 ## 1-6 = num players
