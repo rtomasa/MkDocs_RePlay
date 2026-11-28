@@ -1,6 +1,6 @@
 # Changelog
 
-### v2.2.15
+### v2.2.16
 
 - **Updated cores:** Opera (3DO), Virtual Jaguar, ScummVM (new fork), GameMaker (new), Alpha Player, Dolphin (GC, Wii, Triforce), LRPS2 (PS2)
 - **Created new `replay_bios_v18.zip` pack:**
