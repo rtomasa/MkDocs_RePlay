@@ -1,6 +1,6 @@
 # Changelog
 
-### v2.2.16
+### v2.2.17
 
 - **Updated cores:** Opera (3DO), Virtual Jaguar, ScummVM (new fork), GameMaker (new), Alpha Player, Dolphin (GC, Wii, Triforce), LRPS2 (PS2)
 - **Created new `replay_bios_v18.zip` pack:**
@@ -8,8 +8,9 @@
 - **Updated Alpha Player to v2.12.0**
     - Added support for same-name external `.ass` subtitles
     - Fixed external `.srt` subtitles being reported as loaded without displaying any cues
+    - Fixed deinterlaced video
 - Updated Credits (special thanks to Antonio Abad and Chris Skitch)
-- **Added `REPLAY NATIVE GAMES`** using `roms/native_games` for Raspberry Pi 4/5, supporting:
+- **Added `NATIVE GAMES`** using `roms/native_games` for Raspberry Pi 4/5, supporting:
     - PUBLIC: GameMaker games (`.zgm` ZIP archives)
     - PUBLIC: ScummVM games (`.scummvm`, `.svm`, and `.zsvm` files)
     - INSIDERS: Duke Nukem II
@@ -28,11 +29,9 @@
     - The Raspberry Pi 5 uses its red LED to indicate standby.
 - Added `DISPLAY OFF` under `VIDEO > SCREEN SAVER`. Active Link Play sessions use the `BLACK` screensaver so play can continue.
 - **Added support for libretro asynchronous audio** required by some port game engines
-- Fixed Nintendo Classic controllers
 - Fixed empty setting value menus in `SYSTEM SETTINGS` for external and other cores that provide v2 options without categories
-- Fixed D-pad Up/Left mappings to L2/R2 analog triggers not registering input across systems (#528)
-- Fixed deinterlaced video in Alpha Player
-- Fix Vulkan menu placement on dual displays
+- Fixed D-pad Up/Left mappings to L2/R2 analog triggers not registering input across systems
+- Fixed Vulkan menu placement on dual displays
 - Disabled SDL Nintendo Classic HIDAPI by default to avoid USB input stalls reported with the 8BitDo 64 controller in Switch mode
 
 ### v2.1.0
