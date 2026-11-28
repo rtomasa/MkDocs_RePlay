@@ -132,12 +132,14 @@ nav:
     - ROM Codes and Meanings: romcodes.md
     - M3U Multi-Disc Management: m3u.md
     - Pi3/4 Audio Jack: pi3jack.md
-    - ScummVM: scummvm.md
-    - ScummVM Game IDs: scummvm_db.md
-    - Native Games: native_games.md
     - DOSBox: dosbox.md
     - N64 C-Buttons: n64cbtns.md
     - Emulation Know-How: insights.md
+  - Native Games:
+    - Native Games Setup: native_games.md
+    - Native Game Features: native_game_ports.md
+    - ScummVM Setup: scummvm.md
+    - ScummVM Game IDs: scummvm_db.md
   - Common Issues: issues.md
   - Help & Support: support.md
   - F.A.Q: faq.md

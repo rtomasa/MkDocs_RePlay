@@ -12,7 +12,7 @@ The engine prefix is required for entries whose **Bare ID lookup** is **Ambiguou
 
 Matching ignores case and works in both `roms/scummvm` and `roms/native_games`, including Favorites and Recents. Use an underscore between the engine and game ID, as shown in the **Filename ID** column.
 
-The table contains **12,640 engine-prefixed mappings** and identifies **12,412 unambiguous bare IDs** that also resolve to a full display name. See the [ScummVM guide](scummvm.md#game-names-in-the-browser) for naming behavior and launcher setup, or [RePlay Native Games](native_games.md) for the shared library setup.
+The table contains **12,672 engine-prefixed mappings** and identifies **12,442 unambiguous bare IDs** that also resolve to a full display name. See the [ScummVM guide](scummvm.md#game-names-in-the-browser) for naming behavior and launcher setup, or [RePlay Native Games](native_games.md) for the shared library setup.
 
 ## Mappings
 
@@ -379,6 +379,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `adisystem` | `director` | `director_adisystem` | Adi's Comprehensive Learning System | Unique |
 | `adobe24` | `mtropolis` | `mtropolis_adobe24` | Adobe 24 Hours Tools Sampler | Unique |
 | `adobedimensions` | `director` | `director_adobedimensions` | Professional Tips for Adobe Dimensions | Unique |
+| `adrianmole1` | `glk` | `glk_adrianmole1` | Adrian Mole I | Unique |
+| `adrianmole2` | `glk` | `glk_adrianmole2` | Adrian Mole II | Unique |
 | `adriannight` | `ags` | `ags_adriannight` | Adrian's Night Out | Unique |
 | `Adrift` | `glk` | `glk_adrift` | Adrift IF Game | Unique |
 | `adriftproject` | `glk` | `glk_adriftproject` | The ADRIFT Project: Classified | Unique |
@@ -412,7 +414,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `adventurenoir` | `ags` | `ags_adventurenoir` | Adventure Noir | Unique |
 | `adventurepostman` | `glk` | `glk_adventurepostman` | The Adventures of Postman Matt | Unique |
 | `adventureq` | `glk` | `glk_adventureq` | Adventure! | Unique |
-| `adventurequest` | `ags` | `ags_adventurequest` | Adventure Quest | Unique |
+| `adventurequest` | `ags` | `ags_adventurequest` | Adventure Quest | Ambiguous |
+| `adventurequest` | `glk` | `glk_adventurequest` | Adventure Quest | Ambiguous |
 | `adventurequest2` | `ags` | `ags_adventurequest2` | Adventure Quest 2 - Winterlong | Unique |
 | `adventurerback` | `glk` | `glk_adventurerback` | An Adventurer's Backyard | Unique |
 | `adventuresinspace` | `glk` | `glk_adventuresinspace` | Adventures in Space | Unique |
@@ -2121,6 +2124,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `colony` | `glk` | `glk_colony` | Colony | Ambiguous |
 | `colormind` | `director` | `director_colormind` | ColorMind | Unique |
 | `colorsoncanvas` | `wintermute` | `wintermute_colorsoncanvas` | Colors on Canvas | Unique |
+| `colossaladv` | `glk` | `glk_colossaladv` | Colossal Adventure | Unique |
+| `colossaladvjod` | `glk` | `glk_colossaladvjod` | Colossal Adventure /JoD | Unique |
 | `colourclash` | `ags` | `ags_colourclash` | Colour Clash | Unique |
 | `coloursexploration` | `glk` | `glk_coloursexploration` | An Exploration of Colour | Unique |
 | `colourwise` | `ags` | `ags_colourwise` | ColourWise | Unique |
@@ -2940,6 +2945,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `duelspannedages` | `glk` | `glk_duelspannedages` | The Duel That Spanned the Ages | Unique |
 | `dumbassdrivers` | `ags` | `ags_dumbassdrivers` | Dumbass Drivers! | Unique |
 | `dumont` | `glk` | `glk_dumont` | Dr. Dumont's Wild P.A.R.T.I | Unique |
+| `dungeonadv` | `glk` | `glk_dungeonadv` | Dungeon Adventure | Unique |
+| `dungeonadvjod` | `glk` | `glk_dungeonadvjod` | Dungeon Adventure /JoD | Unique |
 | `dungeonhands` | `ags` | `ags_dungeonhands` | Dungeon Hands | Unique |
 | `dungeonspuzzle` | `glk` | `glk_dungeonspuzzle` | Dungeon's Puzzle | Unique |
 | `dungeonstreet` | `director` | `director_dungeonstreet` | Dungeon Street | Unique |
@@ -3221,6 +3228,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `emailbox` | `glk` | `glk_emailbox` | E-MAILBOX | Unique |
 | `embassy` | `glk` | `glk_embassy` | Embassy | Unique |
 | `emeraldeyes` | `ags` | `ags_emeraldeyes` | Emerald Eyes | Unique |
+| `emeraldisle` | `glk` | `glk_emeraldisle` | Emerald Isle | Unique |
 | `emigre` | `director` | `director_emigre` | Emigre Signs of Type: Big Cheese | Unique |
 | `emilyenough` | `ags` | `ags_emilyenough` | Emily Enough: Imprisoned | Unique |
 | `emmaroide` | `ags` | `ags_emmaroide` | Emma Roide | Unique |
@@ -3294,6 +3302,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `ericmegalith` | `ags` | `ags_ericmegalith` | Eric And The Apostolic Megalith | Unique |
 | `erictheanteater` | `ags` | `ags_erictheanteater` | Eric the Anteater | Unique |
 | `erikotamuraoz` | `director` | `director_erikotamuraoz` | Eriko Tamura: Oz | Unique |
+| `eriktheviking` | `glk` | `glk_eriktheviking` | Erik the Viking | Unique |
 | `erinmyers` | `wintermute` | `wintermute_erinmyers` | The Death of Erin Myers | Unique |
 | `erisvalle` | `glk` | `glk_erisvalle` | Le Lande di Erisvalle | Unique |
 | `erkrealestate` | `ags` | `ags_erkrealestate` | Erk: Adventures in Stone Age Real Estate | Unique |
@@ -4056,6 +4065,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `gmylm` | `glk` | `glk_gmylm` | Give Me Your Lunch Money | Unique |
 | `gna` | `glk` | `glk_gna` | The Generic New York Apartment Building | Unique |
 | `gnap` | `gnap` | `gnap_gnap` | U.F.O.s | Unique |
+| `gnomeranger` | `glk` | `glk_gnomeranger` | Gnome Ranger | Unique |
 | `gnomeshomebrewingadventure` | `ags` | `ags_gnomeshomebrewingadventure` | Gnome's Homebrewing Adventure | Unique |
 | `gnrblex` | `ags` | `ags_gnrblex` | GNRBLEX | Unique |
 | `gnuzoo` | `glk` | `glk_gnuzoo` | Gnu in the Zoo | Unique |
@@ -4651,6 +4661,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `iachini` | `glk` | `glk_iachini` | A Day at the Iachini House | Unique |
 | `iamjason` | `ags` | `ags_iamjason` | IAMJASON | Unique |
 | `iamprey` | `glk` | `glk_iamprey` | I Am Prey | Unique |
+| `ibass` | `sky` | `sky_ibass` | Beneath a Steel Sky iOS remastered | Unique |
 | `ibmcdextra` | `director` | `director_ibmcdextra` | Sony Music CD Extra Sampler | Unique |
 | `ibmcrayola` | `mediastation` | `mediastation_ibmcrayola` | IBM/Crayola Print Factory | Unique |
 | `ibmcrayolaholiday` | `mediastation` | `mediastation_ibmcrayolaholiday` | IBM/Crayola Print Factory Holiday Activity | Unique |
@@ -5746,6 +5757,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `ingenious` | `director` | `director_ingenious` | Ingenious! | Unique |
 | `ingenioused` | `director` | `director_ingenioused` | Ingenious! Education Resources | Unique |
 | `ingoodcompany` | `glk` | `glk_ingoodcompany` | In Good Company | Unique |
+| `ingridsback` | `glk` | `glk_ingridsback` | Ingrid's Back | Unique |
 | `inheritance` | `glk` | `glk_inheritance` | Inheritance | Unique |
 | `inheritancepf` | `glk` | `glk_inheritancepf` | Inheritance | Unique |
 | `inhumane` | `glk` | `glk_inhumane` | Inhumane: An Infralogic Massacre | Unique |
@@ -6160,6 +6172,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `klopoty` | `ags` | `ags_klopoty` | Kłopoty Mirmiła - Rozdział 1 | Unique |
 | `knack` | `glk` | `glk_knack` | Knack! | Unique |
 | `knightiron` | `glk` | `glk_knightiron` | Knight Ironheart | Unique |
+| `knightorc` | `glk` | `glk_knightorc` | Knight Orc | Unique |
 | `knightpursuit` | `ags` | `ags_knightpursuit` | A Knight's Pursuit | Unique |
 | `knightquestforgoldenring` | `ags` | `ags_knightquestforgoldenring` | Knight Quest for the Golden Ring | Unique |
 | `knightsquest3` | `ags` | `ags_knightsquest3` | Knight's Quest III - Tides of Merania | Unique |
@@ -6254,6 +6267,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `lambslaughter` | `ags` | `ags_lambslaughter` | Lamb to the slaughter | Unique |
 | `lamia` | `glk` | `glk_lamia` | Lamia | Unique |
 | `lamplightcity` | `ags` | `ags_lamplightcity` | Lamplight City | Unique |
+| `lancelot` | `glk` | `glk_lancelot` | Lancelot | Unique |
 | `lancelothangover` | `ags` | `ags_lancelothangover` | Lancelot's Hangover | Unique |
 | `lancethepenguin` | `ags` | `ags_lancethepenguin` | Lance The Penguin | Unique |
 | `landdesigner` | `director` | `director_landdesigner` | Sierra Land Designer | Unique |
@@ -6582,6 +6596,9 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `lordbytes1ep8` | `ags` | `ags_lordbytes1ep8` | The Lord of the Bytes - Chapter 1 Ep. 8 | Unique |
 | `lordbytes1ep9` | `ags` | `ags_lordbytes1ep9` | The Lord of the Bytes - Chapter 1 Ep. 9 | Unique |
 | `lordoflight` | `ags` | `ags_lordoflight` | Lord of Light | Unique |
+| `lordsoftime` | `glk` | `glk_lordsoftime` | Lords of Time | Unique |
+| `lordsoftimetm` | `glk` | `glk_lordsoftimetm` | Lords of Time /T&amp;M | Unique |
+| `lordsoftimetmgd` | `glk` | `glk_lordsoftimetmgd` | Lords of Time /T&amp;M GD | Unique |
 | `lorrylen` | `ags` | `ags_lorrylen` | Lorry Len | Unique |
 | `lorryloader` | `ags` | `ags_lorryloader` | Lorry Loader | Unique |
 | `losjovenesdelaguerra` | `ags` | `ags_losjovenesdelaguerra` | Los Jovenes De La Guerra | Unique |
@@ -8850,6 +8867,9 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `pressit` | `director` | `director_pressit` | PRESSiT | Unique |
 | `previewreprise` | `director` | `director_previewreprise` | Preview &amp; Reprise: Haruhiko Shono | Unique |
 | `priceoffreedom` | `glk` | `glk_priceoffreedom` | The Price of Freedom | Unique |
+| `priceofmagik` | `glk` | `glk_priceofmagik` | Price of Magik | Unique |
+| `priceofmagiktm` | `glk` | `glk_priceofmagiktm` | Price of Magik /T&amp;M | Unique |
+| `priceofmagiktmgd` | `glk` | `glk_priceofmagiktmgd` | Price of Magik /T&amp;M GD | Unique |
 | `priderelatives` | `ags` | `ags_priderelatives` | Pride &amp; Relatives | Unique |
 | `primordia` | `ags` | `ags_primordia` | Primordia | Unique |
 | `primordiaconduit` | `ags` | `ags_primordiaconduit` | Primordia: The Conduit Cut | Unique |
@@ -9187,6 +9207,9 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `redflagg` | `ags` | `ags_redflagg` | Red Flagg in: Don't Call Me Blue! | Unique |
 | `redflaggredux` | `ags` | `ags_redflaggredux` | Red Flagg in: Don't Call me Blue! REDUX | Unique |
 | `redhotoverdrive` | `ags` | `ags_redhotoverdrive` | Red Hot Overdrive | Unique |
+| `redmoon` | `glk` | `glk_redmoon` | Red Moon | Unique |
+| `redmoontm` | `glk` | `glk_redmoontm` | Red Moon /T&amp;M | Unique |
+| `redmoontmgd` | `glk` | `glk_redmoontmgd` | Red Moon /T&amp;M GD | Unique |
 | `rednex` | `director` | `director_rednex` | Inbred With REDNEX | Unique |
 | `redpantsep1` | `ags` | `ags_redpantsep1` | The Adventures of Redpants: The Princess and the Beanstalk | Unique |
 | `redpantsep2` | `ags` | `ags_redpantsep2` | Redpants Meets Robinson Clauseau | Unique |
@@ -9256,6 +9279,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `returnofdvs` | `ags` | `ags_returnofdvs` | Return of Die Vie Ess | Unique |
 | `returnpirteislei5` | `glk` | `glk_returnpirteislei5` | S.A.C.A. #14A: Return to Pirate's Isle | Unique |
 | `returntocivilization` | `ags` | `ags_returntocivilization` | Return To Civilization | Unique |
+| `returntoeden` | `glk` | `glk_returntoeden` | Return to Eden | Unique |
+| `returntoedensd` | `glk` | `glk_returntoedensd` | Return to Eden /SD | Unique |
 | `revdemo` | `director` | `director_revdemo` | Macromedia Director 4.0 Revolution | Unique |
 | `revelation` | `ags` | `ags_revelation` | Revelation | Unique |
 | `revenants` | `ags` | `ags_revenants` | Revenants | Unique |
@@ -9553,6 +9578,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `scalpel` | `sherlock` | `sherlock_scalpel` | The Lost Files of Sherlock Holmes: The Case of the Serrated Scalpel | Unique |
 | `scandal` | `glk` | `glk_scandal` | Scandal on the Seven Seas | Unique |
 | `scanmon` | `director` | `director_scanmon` | ScanMon | Unique |
+| `scapeghost` | `glk` | `glk_scapeghost` | Scapeghost | Unique |
 | `scarabeekatana` | `glk` | `glk_scarabeekatana` | Le Scarabee et le Katana | Unique |
 | `scarafaggio` | `glk` | `glk_scarafaggio` | Lo Scarafaggio | Unique |
 | `scarecrowquest` | `ags` | `ags_scarecrowquest` | Scarecrow and his quest for a brain | Unique |
@@ -10237,6 +10263,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `skrexevalquest` | `ags` | `ags_skrexevalquest` | Skrexeval's Quest | Unique |
 | `skugalake` | `glk` | `glk_skugalake` | Visit Skuga Lake | Unique |
 | `skumring` | `ags` | `ags_skumring` | Skumring | Unique |
+| `sky` | `sky` | `sky_sky` | Beneath a Steel Sky | Unique |
 | `skyadventure` | `ags` | `ags_skyadventure` | Sky Adventure | Unique |
 | `skyborg` | `director` | `director_skyborg` | SkyBorg: Into the Vortex | Unique |
 | `skyfall` | `ags` | `ags_skyfall` | Skyfall | Unique |
@@ -10326,6 +10353,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `sniperscope` | `glk` | `glk_sniperscope` | Sniper Scope | Unique |
 | `snipertower` | `ags` | `ags_snipertower` | Sniper and spotter climbing a tower | Unique |
 | `snow7han` | `director` | `director_snow7han` | Snow White and the Seven Hansels: The Fairy Tale Game | Unique |
+| `snowball` | `glk` | `glk_snowball` | Snowball | Unique |
+| `snowballsd` | `glk` | `glk_snowballsd` | Snowball /SD | Unique |
 | `snowdrift` | `glk` | `glk_snowdrift` | Snowdrift | Unique |
 | `snowedin` | `glk` | `glk_snowedin` | Snowed In | Unique |
 | `snowman` | `glk` | `glk_snowman` | Snowman Sextet Part I: But for a Single Flake | Unique |
@@ -11182,6 +11211,7 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `theantidote` | `ags` | `ags_theantidote` | The Antidote | Unique |
 | `theapartment` | `director` | `director_theapartment` | The Apartment, Interactive demo | Unique |
 | `theapprentice` | `glk` | `glk_theapprentice` | The Apprentice | Unique |
+| `thearchers` | `glk` | `glk_thearchers` | The Archers | Unique |
 | `theargument` | `glk` | `glk_theargument` | The Argument | Unique |
 | `theartifact` | `ags` | `ags_theartifact` | The Artifact | Unique |
 | `theaspiroxcase` | `ags` | `ags_theaspiroxcase` | The Aspirox Case / L'Affaire Aspirox | Unique |
@@ -12427,6 +12457,8 @@ The table contains **12,640 engine-prefixed mappings** and identifies **12,412 u
 | `worldupsidedown` | `glk` | `glk_worldupsidedown` | The World Turned Upside Down | Unique |
 | `wormhole` | `glk` | `glk_wormhole` | Wormhole: The Beginning | Unique |
 | `wormholech1` | `ags` | `ags_wormholech1` | Wormhole - Capítulo 1 | Unique |
+| `worminparadise` | `glk` | `glk_worminparadise` | Worm in Paradise | Unique |
+| `worminparadisesd` | `glk` | `glk_worminparadisesd` | Worm in Paradise /SD | Unique |
 | `wpmainstreet` | `director` | `director_wpmainstreet` | WordPerfect Main Street | Unique |
 | `wraakzucht` | `glk` | `glk_wraakzucht` | Wraakzucht | Unique |
 | `wraithblaster` | `glk` | `glk_wraithblaster` | Wraith Blaster | Unique |
