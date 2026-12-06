@@ -1,9 +1,9 @@
 # Changelog
 
-### v2.2.17
+### v2.2.19
 
 - **Updated cores:** Opera (3DO), Virtual Jaguar, ScummVM (new fork), GameMaker (new), Alpha Player, Dolphin (GC, Wii, Triforce), LRPS2 (PS2)
-- **Created new `replay_bios_v18.zip` pack:**
+- **Created new `replay_bios_v19.zip` pack:**
     - Added some required Native Game files
 - **Updated Alpha Player to v2.12.0**
     - Added support for same-name external `.ass` subtitles
